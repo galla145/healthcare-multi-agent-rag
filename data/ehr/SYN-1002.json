@@ -1,0 +1,12 @@
+{
+  "patient_id": "SYN-1002",
+  "encounter_date": "2026-03-02",
+  "encounter_type": "Outpatient visit summary",
+  "demographics": "52-year-old male (synthetic record).",
+  "chief_complaint": "Sore throat, nasal congestion and mild cough for 3 days.",
+  "assessment": "Acute upper respiratory infection, likely viral (J06.9). No red-flag findings. Vital signs within normal limits.",
+  "plan": "Supportive care with fluids, rest and acetaminophen as needed. No antibiotics indicated. Return if symptoms persist beyond 10 days or worsen.",
+  "past_medical_history": ["Seasonal allergic rhinitis"],
+  "current_medications": ["Loratadine 10 mg daily as needed"],
+  "follow_up_plan": "No routine follow-up needed."
+}

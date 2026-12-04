@@ -1,0 +1,11 @@
+{
+  "patient_id": "SYN-1003",
+  "encounter_date": "2026-01-20",
+  "encounter_type": "Cardiology clinic note",
+  "demographics": "74-year-old female (synthetic record).",
+  "past_medical_history": ["Heart failure with reduced ejection fraction (EF 30%)", "Atrial fibrillation", "Hypertension"],
+  "assessment": "Chronic heart failure, NYHA class II, euvolemic on exam. Atrial fibrillation with controlled ventricular rate.",
+  "current_medications": ["Sacubitril-valsartan 49/51 mg twice daily", "Metoprolol succinate 100 mg daily", "Spironolactone 25 mg daily", "Dapagliflozin 10 mg daily", "Apixaban 5 mg twice daily", "Furosemide 20 mg daily"],
+  "plan": "Continue guideline-directed medical therapy. Check potassium and creatinine in 2 weeks. Daily weights; call clinic for weight gain of more than 2 pounds in a day or 5 pounds in a week.",
+  "follow_up_plan": "Cardiology follow-up in 3 months with repeat echocardiogram."
+}

@@ -1,0 +1,13 @@
+{
+  "patient_id": "SYN-1001",
+  "encounter_date": "2026-02-14",
+  "encounter_type": "Inpatient discharge summary",
+  "demographics": "68-year-old male (synthetic record).",
+  "admission_reason": "Admitted with community-acquired pneumonia of the right lower lobe and hyperglycemia.",
+  "past_medical_history": ["Type 2 diabetes mellitus", "Hypertension", "Chronic kidney disease stage 3a (eGFR 52)"],
+  "hospital_course": "Treated with ceftriaxone and azithromycin, transitioned to oral amoxicillin-clavulanate on day 3. Afebrile for 48 hours prior to discharge. A1C was 8.9%. Basal insulin was started during admission.",
+  "discharge_medications": ["Amoxicillin-clavulanate 875 mg twice daily for 3 more days", "Metformin 500 mg twice daily (dose limited by eGFR)", "Insulin glargine 12 units nightly", "Empagliflozin 10 mg daily (new, for diabetes with CKD)", "Lisinopril 20 mg daily"],
+  "allergies": ["Sulfa drugs (rash)"],
+  "follow_up_plan": "Primary care visit within 7 days. Repeat basic metabolic panel in 1-2 weeks to monitor kidney function and potassium after starting empagliflozin. Endocrinology referral for insulin titration. Home glucose monitoring twice daily.",
+  "patient_instructions": "Return to the emergency department for fever above 101 F, shortness of breath, confusion, or blood glucose below 70 mg/dL with symptoms."
+}
